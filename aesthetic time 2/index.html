@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aesthetic Boba Timer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="pink">
+  <div class="container">
+
+    <h1>✨ Aesthetic Boba Timer ✨</h1>
+
+    <!-- Theme Selector -->
+    <div class="theme-buttons">
+      <button onclick="setTheme('pink')">🌸 Pink</button>
+      <button onclick="setTheme('matcha')">🍵 Matcha</button>
+      <button onclick="setTheme('brown')">☕ Brown</button>
+      <button onclick="setTheme('strawberry')">🍓 Strawberry</button>
+    </div>
+
+    <!-- Timer -->
+    <div id="timer">30:00</div>
+    <div class="timer-controls">
+      <button onclick="startTimer(30)">Start 30 min</button>
+      <button onclick="stopTimer()">Stop</button>
+    </div>
+
+    <!-- Cup Section -->
+    <div class="cup-container">
+      <div class="boba-cup">
+        <div class="lid"></div>
+        <div class="straw"></div>
+        <div class="liquid" id="liquid"></div>
+        <div id="toppings"></div>
+        <div id="steam"></div>
+      </div>
+    </div>
+
+    <!-- Drink Selector -->
+    <div class="drink-buttons">
+      <button onclick="selectDrink('Hot Cocoa')">🍫 Hot Cocoa</button>
+      <button onclick="selectDrink('Cold Coffee')">🧋 Cold Coffee</button>
+      <button onclick="selectDrink('Latte')">☕ Latte</button>
+      <button onclick="selectDrink('Strawberry Milk')">🍓 Strawberry Milk</button>
+      <button onclick="selectDrink('Matcha')">🍵 Matcha</button>
+    </div>
+
+    <!-- Break Message -->
+    <div id="breakMessage" class="hidden">
+      <h2>☕ Take a Break! 5 min ☕</h2>
+    </div>
+
+    <!-- Drink Recipes Sidebar -->
+    <div class="sidebar">
+      <button id="recipeButton" onclick="toggleRecipe()">Drink Recipes 🥤</button>
+      <div id="recipeList" class="hidden">
+        <ul>
+          <li>Hot Cocoa: Cocoa + Milk + Marshmallows</li>
+          <li>Cold Coffee: Coffee + Ice + Milk</li>
+          <li>Latte: Espresso + Steamed Milk + Foam</li>
+          <li>Strawberry Milk: Strawberry Syrup + Milk + Froth</li>
+          <li>Matcha: Matcha Powder + Milk + Froth</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
